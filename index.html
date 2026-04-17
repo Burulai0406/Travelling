@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Practicing Bootstrap</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <div>
+    <!--Navbar-->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#"
+          ><img src="logo.jpg" alt="logo" width="80"
+        /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#destination">Destination</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact Us</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!--Carousel-->
+    <div id="carouselExampleIndicators" class="carousel slide">
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide-to="0"
+          class="active"
+          aria-current="true"
+          aria-label="Slide 1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide-to="1"
+          aria-label="Slide 2"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide-to="2"
+          aria-label="Slide 3"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide-to="3"
+          aria-label="Slide 4"
+        ></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="lighthouse.jpg" class="d-block w-100" alt="lighthouse" />
+        </div>
+        <div class="carousel-item">
+          <img src="geese.jpg" class="d-block w-100" alt="geese" />
+        </div>
+        <div class="carousel-item">
+          <img src="mountains.jpg" class="d-block w-100" alt="mountains" />
+        </div>
+        <div class="carousel-item">
+          <img src="falls.jpg" class="d-block w-100" alt="falls" />
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <!--Main Container-->
+    <div class="container">
+      <h1 class="text-center p-5 mb-5 mt-5">Tour Canada Today!</h1>
+      <div class="w-100 bg-dark-subtle p-5 p-5 mb-5">
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis
+          veritatis officia delectus numquam quasi esse quod assumenda nemo
+          aspernatur unde laboriosam, quo, earum inventore ipsum corporis
+          aliquam. Magnam, perferendis! Facilis quam repellendus officia saepe,
+          iure deleniti? Distinctio totam deserunt repudiandae, excepturi quidem
+          explicabo illum pariatur temporibus optio sapiente. Voluptate officiis
+          quos ad incidunt, inventore deleniti sequi corporis? Voluptas eaque a
+          rem earum dignissimos aliquid nostrum doloribus adipisci assumenda.
+          Necessitatibus, culpa? Voluptatem officia, vero nesciunt iste qui
+          quasi sint tenetur sit quia, quos aperiam aut ea id doloremque alias,
+          harum odit rerum quis assumenda eius possimus deleniti perferendis nam
+          fugiat. Similique asperiores quas perferendis voluptas provident
+          alias? Officiis sint id ipsam eum ullam dicta at fugiat, ea tenetur
+          numquam enim eveniet hic cupiditate animi corrupti adipisci odit a
+          inventore repudiandae mollitia quidem consectetur. Aliquam saepe amet
+          labore nostrum perferendis laboriosam non a voluptates ipsum,
+          aspernatur totam architecto est sunt eveniet distinctio. Velit est
+          fugit laborum atque. Dolores esse obcaecati fugiat eligendi, modi
+          eaque labore odio? Aperiam adipisci doloremque totam illo atque
+          molestiae reprehenderit consequatur, eos quaerat voluptates nemo
+        </p>
+        <button type="button" class="btn btn-primary btn-lg">
+          Book Your Trip Now
+        </button>
+      </div>
+      <h2 id="destination" class="fs-1 p-5 mt-5 mb-5 text-center">
+        Popular Destinations
+      </h2>
+    </div>
+
+    <div class="row">
+      <div class="col">
+        <!--Card1-->
+        <div class="card">
+          <img src="mountains.jpg" class="card-img-top" alt="mountains" />
+          <div class="card-body">
+            <h5 class="card-title">Banff</h5>
+            <p class="card-text">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Laboriosam, molestias! Earum eius, veritatis libero magnam autem
+              cupiditate quidem inventore vero laboriosam modi eaque corrupti
+              hic quibusdam nisi eum maiores eligendi!
+            </p>
+            <a href="#" class="btn btn-primary">Read more</a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <!--Card2-->
+        <div class="card">
+          <img src="lighthouse.jpg" class="card-img-top" alt="house" />
+          <div class="card-body">
+            <h5 class="card-title">Peggy's cove</h5>
+            <p class="card-text">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Laboriosam, molestias! Earum eius, veritatis libero magnam autem
+              cupiditate quidem inventore vero laboriosam modi eaque corrupti
+              hic quibusdam nisi eum maiores eligendi!
+            </p>
+            <a href="#" class="btn btn-primary">Read more</a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <!--Card3-->
+        <div class="card">
+          <img src="yukon.jpg" class="card-img-top" alt="yukon" />
+          <div class="card-body">
+            <h5 class="card-title">Yukon</h5>
+            <p class="card-text">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Laboriosam, molestias! Earum eius, veritatis libero magnam autem
+              cupiditate quidem inventore vero laboriosam modi eaque corrupti
+              hic quibusdam nisi eum maiores eligendi!
+            </p>
+            <a href="#" class="btn btn-primary">Read more</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--About-->
+    <h2 id="about" class="fs-1 p-5 mt-5 mb-5 text-center">About</h2>
+    <div class="row">
+      <div class="col-6">
+        <div class="bg-secondary text-white p-5  mt-5 mb-5">
+          <p>
+            <h2>Rates</h2>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptas
+            ipsum quam molestiae facere ab praesentium quibusdam labore pariatur
+            nostrum provident similique doloremque cum, earum architecto. Minus
+            sapiente quos temporibus, ab corrupti explicabo harum voluptatibus
+            corporis rem distinctio minima quibusdam at cum quae. Facilis
+            eveniet deleniti, repellat aperiam quam laborum sit!
+          </p>
+        </div>
+      </div>
+      <div class="col-6">
+        <div class="bg-dark-subtle text-black p-5  mt-5 mb-5">
+          <p>
+            <h2>Fees</h2>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptas
+            ipsum quam molestiae facere ab praesentium quibusdam labore pariatur
+            nostrum provident similique doloremque cum, earum architecto. Minus
+            sapiente quos temporibus, ab corrupti explicabo harum voluptatibus
+            corporis rem distinctio minima quibusdam at cum quae. Facilis
+            eveniet deleniti, repellat aperiam quam laborum sit!
+          </p>
+        </div>
+      </div>
+      <div class="col-6">
+        <div class="bg-dark-subtle text-black p-5  mt-5 mb-5">
+          <p>
+            <h2>Popular Sites</h2>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptas
+            ipsum quam molestiae facere ab praesentium quibusdam labore pariatur
+            nostrum provident similique doloremque cum, earum architecto. Minus
+            sapiente quos temporibus, ab corrupti explicabo harum voluptatibus
+            corporis rem distinctio minima quibusdam at cum quae. Facilis
+            eveniet deleniti, repellat aperiam quam laborum sit!
+          </p>
+        </div>
+      </div>
+      <div class="col-6">
+        <div class="bg-secondary text-white p-5  mt-5 mb-5">
+          <p>
+            <h2>Features</h2>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptas
+            ipsum quam molestiae facere ab praesentium quibusdam labore pariatur
+            nostrum provident similique doloremque cum, earum architecto. Minus
+            sapiente quos temporibus, ab corrupti explicabo harum voluptatibus
+            corporis rem distinctio minima quibusdam at cum quae. Facilis
+            eveniet deleniti, repellat aperiam quam laborum sit!
+          </p>
+        </div>
+      </div>
+      
+    </div>
+    <!--Contact Us-->
+     <h2 id="contact" class="fs-1 p-5 mt-5 mb-5 text-center">Contact Us</h2>
+       <div class="w-100 bg-dark-subtle p-5 p-5 mb-5">
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis
+          veritatis officia delectus numquam quasi esse quod assumenda nemo
+          aspernatur unde laboriosam, quo, earum inventore ipsum corporis
+          aliquam. Magnam, perferendis! Facilis quam repellendus officia saepe,
+          iure deleniti? Distinctio totam deserunt repudiandae, excepturi quidem
+          explicabo illum pariatur temporibus optio sapiente. Voluptate officiis
+          quos ad incidunt, inventore deleniti sequi corporis? Voluptas eaque a
+          rem earum dignissimos aliquid nostrum doloribus adipisci assumenda.
+          Necessitatibus, culpa? Voluptatem officia, vero nesciunt iste qui
+          quasi sint tenetur sit quia, quos aperiam aut ea id doloremque alias,
+          harum odit rerum quis assumenda eius possimus deleniti perferendis nam
+          fugiat. Similique asperiores quas perferendis voluptas provident
+          alias? Officiis sint id ipsam eum ullam dicta at fugiat, ea tenetur
+          numquam enim eveniet hic cupiditate animi corrupti adipisci odit a
+          inventore repudiandae mollitia quidem consectetur. Aliquam saepe amet
+          labore nostrum perferendis laboriosam non a voluptates ipsum,
+          aspernatur totam architecto est sunt eveniet distinctio. Velit est
+          fugit laborum atque. Dolores esse obcaecati fugiat eligendi, modi
+          eaque labore odio? Aperiam adipisci doloremque totam illo atque
+          molestiae reprehenderit consequatur, eos quaerat voluptates nemo
+        </p>
+        <button type="button" class="btn btn-primary btn-lg"><a href="mailto:abc@def.com" class="text-white text-decoration-none"> Contact Us  For More Information</a>
+        
+        </button>
+      </div>
+
+          <h2 class="fs-1 p-5 mt-5 mb-5 text-center">
+       RELAX IN BEAUTIFUL CANADA
+      </h2>
+      <img src="vacayjpg.jpg" alt="vacation" class="w-100 mb-5">
+<!--End of container-->
+    </div>
+      <footer class="bg-dark mt-5 p-5 text-white text-center">
+        <p>Tour Canada Today</p>
+        <p><a href="mailto: abc@def.com" class="text-white">Email Us</a></p>
+      </footer>
+   
+  
+  
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
